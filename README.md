@@ -1,21 +1,23 @@
 # Platen
 
-A private toolkit of 185 tools that run entirely in your browser. Nothing is uploaded and nothing is tracked.
+A private toolkit of browser tools. Everything runs on your device: nothing is uploaded and nothing is tracked.
 
 **Live site:** https://meet-ball831.github.io/platen/
 
-## Interactive Motion & Button Cues
+## What is inside
 
-- **Letterpress Ink-Stamp Click Cues:** Buttons and actions feature an expanding tactile ink-stamp ripple from the pointer origin on press.
-- **Spring Toast Bounces:** Notification banners (e.g. "Copied", "Downloaded <file>") enter with an animated letterpress stamp-down bounce and tilt.
-- **Micro-Interactions:** Favorite stars pop and rotate with an elastic bounce on click; downloads automatically trigger a download confirmation toast.
-- **Scroll & Grid Motion:** Scroll-progress indicator, staggered card reveals with CSS scroll-driven animations, section divider reveals, and reduced-motion compliance.
+- PDF tools: merge, split, reorder, rotate, watermark, sign, protect, compress and more
+- Image tools: convert, compress, resize, crop, effects, background removal
+- Audio and video tools: editor, converters, target-size compressor, recorders, voice changer
+- Funny face filters, funny video filters and funny camera, including original approximations of common call-app effects (touch up, goof, nervous, puppy, tears, sparkles and others)
+- Text, developer, data, design, business and utility tools
 
-## Reverse-Engineered Filters & Audio Effects
+## Notes on filters and voice effects
 
-- **Baby Doll Lens (Cabbage Patch Kid / "ggg11"):** Exact small beady doll button eyes ($0.17\times u$), bilateral chubby cheek bulges, porcelain smoothing, and rosy cheek blush.
-- **Voice Changer Suite (Instagram Reels & TikTok):** Helium ($+16$ st), Giant ($-8$ st with $+12\text{ dB}$ resonant $200\text{ Hz}$ bass), Vocalist (dual stereo chorus + presence EQ + slapback), Announcer (warm broadcast EQ + compression + PA room reflection), Robot ($55\text{ Hz}$ ring modulation + metallic comb filter), and 11 other effects.
+- The filters and voice effects are original approximations. They are not copies of Instagram, Snapchat, TikTok or WhatsApp effects and are not affiliated with them.
+- Face detection uses a basic OpenCV cascade with estimated landmarks, so placement can be off. You can drag the points to correct it.
+- The voice changer records, processes and lets you download audio. It is not live.
 
-## Face Detection & Tracking
+## Credits
 
-Frontal face detection runs locally via an embedded OpenCV LBP cascade. Fine-tuning handles and pixel template tracking ensure real-time tracking during camera recording.
+Face detection uses an OpenCV cascade, licensed under its own terms.
